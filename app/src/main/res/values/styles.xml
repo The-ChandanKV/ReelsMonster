@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">ReelMonster</string>
+    <color name="launcher_background">#2C1847</color>
+    <style name="Theme.ReelMonster" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">#FFF8FC</item>
+    </style>
+    <style name="Theme.ReelMonster.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#F1E5FF</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_monster</item>
+        <item name="postSplashScreenTheme">@style/Theme.ReelMonster</item>
+    </style>
+</resources>
